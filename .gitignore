@@ -5,3 +5,4 @@ tmp_*
 /hpvsim/data/__pycache__
 /project_modelling/InterventionAlgorithms/__pycache__
 *.pyc
+/project_documents/scratch notes still in use/Private
